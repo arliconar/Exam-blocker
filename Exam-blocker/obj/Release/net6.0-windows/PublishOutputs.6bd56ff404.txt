@@ -1,0 +1,17 @@
+D:\asser\Exam-blocker.exe
+D:\asser\Exam-blocker.dll
+D:\asser\Exam-blocker.deps.json
+D:\asser\Exam-blocker.runtimeconfig.json
+D:\asser\Exam-blocker.pdb
+D:\asser\Avalonia.Base.dll
+D:\asser\Avalonia.Controls.dll
+D:\asser\Avalonia.DesignerSupport.dll
+D:\asser\Avalonia.Dialogs.dll
+D:\asser\Avalonia.Markup.Xaml.dll
+D:\asser\Avalonia.Markup.dll
+D:\asser\Avalonia.Metal.dll
+D:\asser\Avalonia.MicroCom.dll
+D:\asser\Avalonia.OpenGL.dll
+D:\asser\Avalonia.dll
+D:\asser\Avalonia.Remote.Protocol.dll
+D:\asser\MicroCom.Runtime.dll

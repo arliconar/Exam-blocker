@@ -1,0 +1,17 @@
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\bin\Debug\net6.0-windows\Exam-blocker.exe
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\bin\Debug\net6.0-windows\Exam-blocker.deps.json
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\bin\Debug\net6.0-windows\Exam-blocker.runtimeconfig.json
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\bin\Debug\net6.0-windows\Exam-blocker.dll
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\bin\Debug\net6.0-windows\Exam-blocker.pdb
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.csproj.AssemblyReference.cache
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam_blocker.Form1.resources
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.csproj.GenerateResource.cache
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.AssemblyInfoInputs.cache
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.AssemblyInfo.cs
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.csproj.CoreCompileInputs.cache
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.dll
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\refint\Exam-blocker.dll
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.pdb
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\Exam-blocker.genruntimeconfig.cache
+C:\Users\artzm\source\repos\Exam-blocker\Exam-blocker\obj\Debug\net6.0-windows\ref\Exam-blocker.dll

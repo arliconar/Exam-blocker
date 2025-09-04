@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "TRFe939KJCa9exvyxxmGotcKZVNiav8+CylNUa1WzhWlYo9W3mSbLkFF1uKjgyvDp5o6CvibkJYQHZTwIA7CwA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\artzm\\OneDrive\\Codes\\Exam-blocker\\Exam-blocker\\Exam-blocker.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\artzm\\.nuget\\packages\\avalonia\\11.0.3\\avalonia.11.0.3.nupkg.sha512",
+    "C:\\Users\\artzm\\.nuget\\packages\\avalonia.buildservices\\0.0.29\\avalonia.buildservices.0.0.29.nupkg.sha512",
+    "C:\\Users\\artzm\\.nuget\\packages\\avalonia.remote.protocol\\11.0.3\\avalonia.remote.protocol.11.0.3.nupkg.sha512",
+    "C:\\Users\\artzm\\.nuget\\packages\\microcom.runtime\\0.11.0\\microcom.runtime.0.11.0.nupkg.sha512",
+    "C:\\Users\\artzm\\.nuget\\packages\\system.componentmodel.annotations\\4.5.0\\system.componentmodel.annotations.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
